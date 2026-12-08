@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:41:20.399Z",
+  "generatedAt": "2026-12-08T07:47:48.764Z",
   "timezone": "UTC",
   "channelCount": 80,
   "protectedChannelCount": 37,
@@ -9,19 +9,19 @@
       "name": "vbskycn-ipv4",
       "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
       "ok": true,
-      "candidateCount": 20
+      "candidateCount": 18
     },
     {
       "name": "zilong7728-best",
       "url": "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/main/best_sorted.m3u",
       "ok": true,
-      "candidateCount": 19
+      "candidateCount": 18
     },
     {
       "name": "alantang1977-ipv4",
       "url": "https://raw.githubusercontent.com/alantang1977/iptv_api/main/output/live_ipv4.m3u",
       "ok": true,
-      "candidateCount": 602
+      "candidateCount": 601
     }
   ],
   "channels": [
@@ -57,16 +57,16 @@
       "candidateCount": 6,
       "passed": [
         "http://120.40.39.246:352/newlive/live/hls/3/live.m3u8",
-        "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2"
+        "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2",
+        "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路5"
       ],
       "currentFirstPassed": true,
       "keptCurrentFirst": true,
       "selected": [
         "http://120.40.39.246:352/newlive/live/hls/3/live.m3u8",
-        "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2",
         "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路5",
+        "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://gmxw.7766.org:808/hls/91/index.m3u8",
         "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路4"
       ],
@@ -220,12 +220,12 @@
         "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "currentFirstPassed": true,
-      "keptCurrentFirst": false,
+      "keptCurrentFirst": true,
       "selected": [
         "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://113.15.109.216:59901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "keptPrevious": true
+      "keptPrevious": false
     },
     {
       "name": "CCTV-13",
@@ -275,8 +275,7 @@
       "name": "CCTV-17",
       "candidateCount": 6,
       "passed": [
-        "http://183.250.156.180:9999/newlive/live/hls/17/live.m3u8",
-        "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd$IPV4•线路3"
+        "http://183.250.156.180:9999/newlive/live/hls/17/live.m3u8"
       ],
       "currentFirstPassed": true,
       "keptCurrentFirst": true,
@@ -334,9 +333,13 @@
     {
       "name": "东方卫视",
       "candidateCount": 6,
-      "passed": [],
-      "currentFirstPassed": false,
-      "keptCurrentFirst": false,
+      "passed": [
+        "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+        "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+      ],
+      "currentFirstPassed": true,
+      "keptCurrentFirst": true,
       "selected": [
         "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
         "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
@@ -344,7 +347,7 @@
         "http://120.198.95.220:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://t.061899.xyz/tl/tl.php?id=dfws"
       ],
-      "keptPrevious": true
+      "keptPrevious": false
     },
     {
       "name": "东南卫视",
@@ -556,29 +559,33 @@
     },
     {
       "name": "陕西卫视",
-      "candidateCount": 2,
-      "passed": [],
+      "candidateCount": 3,
+      "passed": [
+        "http://stream.snrtv.com/sxbc-star-gpFIU9.m3u8"
+      ],
       "currentFirstPassed": false,
       "keptCurrentFirst": false,
       "selected": [
+        "http://stream.snrtv.com/sxbc-star-gpFIU9.m3u8",
         "http://101.66.194.176:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://101.66.198.18:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://101.66.198.184:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0"
       ],
-      "keptPrevious": true
+      "keptPrevious": false
     },
     {
       "name": "四川卫视",
       "candidateCount": 6,
       "passed": [
-        "http://120.198.95.220:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1"
+        "http://120.198.95.220:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1",
+        "https://piccpndks.v.kcdnvip.com/audio/sichuan_2/index.m3u8"
       ],
       "currentFirstPassed": true,
       "keptCurrentFirst": true,
       "selected": [
         "http://120.198.95.220:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1",
-        "http://101.66.194.29:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "https://piccpndks.v.kcdnvip.com/audio/sichuan_2/index.m3u8"
+        "https://piccpndks.v.kcdnvip.com/audio/sichuan_2/index.m3u8",
+        "http://101.66.194.29:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0"
       ],
       "keptPrevious": false
     },
@@ -621,12 +628,12 @@
         "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd"
       ],
       "currentFirstPassed": true,
-      "keptCurrentFirst": false,
+      "keptCurrentFirst": true,
       "selected": [
         "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
         "http://59.39.89.130:60901/tsfile/live/0125_17.m3u8?key=txiptv&playlive=1&authid=0"
       ],
-      "keptPrevious": true
+      "keptPrevious": false
     },
     {
       "name": "延边卫视",
@@ -667,7 +674,7 @@
       "candidateCount": 6,
       "passed": [
         "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+        "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
         "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
         "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8$IPV4•线路3"
       ],
@@ -675,11 +682,11 @@
       "keptCurrentFirst": true,
       "selected": [
         "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+        "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
         "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
         "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
         "http://120.198.95.220:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&down=1",
-        "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?"
+        "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
       ],
       "keptPrevious": false
     }
@@ -690,133 +697,133 @@
       "url": "http://120.40.39.246:352/newlive/live/hls/1/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2159
+      "elapsedMs": 2471
     },
     {
       "name": "CCTV-1",
       "url": "http://101.35.240.114:88/live.php?id=CCTV1$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 402
+      "elapsedMs": 462
     },
     {
       "name": "CCTV-1",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv1$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10167
+      "elapsedMs": 10749
     },
     {
       "name": "CCTV-1",
       "url": "http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 1159
+      "elapsedMs": 2448
     },
     {
       "name": "CCTV-1",
       "url": "http://175.8.28.207:9999/tsfile/live/0001_1.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10167
+      "elapsedMs": 10250
     },
     {
       "name": "CCTV-1",
       "url": "http://t.061899.xyz/tl/tl.php?id=cctv1$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 1106
+      "elapsedMs": 1449
     },
     {
       "name": "CCTV-2",
       "url": "http://120.40.39.246:352/newlive/live/hls/2/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2572
+      "elapsedMs": 2001
     },
     {
       "name": "CCTV-2",
       "url": "http://148.135.93.213/live.php?id=CCTV2$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10167
+      "elapsedMs": 10248
     },
     {
       "name": "CCTV-2",
       "url": "http://43.251.226.89:8080/play/2.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10264
+      "elapsedMs": 10287
     },
     {
       "name": "CCTV-2",
       "url": "http://112.27.235.94:8000/hls/2/index.m3u8$IPV4•线路3",
       "ok": false,
       "reason": "HTTP 500",
-      "elapsedMs": 299
+      "elapsedMs": 367
     },
     {
       "name": "CCTV-2",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv2$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10506
+      "elapsedMs": 10431
     },
     {
       "name": "CCTV-2",
       "url": "http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 252
+      "elapsedMs": 447
     },
     {
       "name": "CCTV-3",
       "url": "http://120.40.39.246:352/newlive/live/hls/3/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1021
-    },
-    {
-      "name": "CCTV-3",
-      "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "ok": true,
-      "type": "hls-media",
-      "elapsedMs": 7159
+      "elapsedMs": 670
     },
     {
       "name": "CCTV-3",
       "url": "http://101.35.240.114:88/live.php?id=CCTV3$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 194
+      "elapsedMs": 229
     },
     {
       "name": "CCTV-3",
       "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 6487
+      "elapsedMs": 1041
     },
     {
       "name": "CCTV-3",
       "url": "http://183.215.134.239:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10397
+      "elapsedMs": 10070
     },
     {
       "name": "CCTV-3",
       "url": "http://39.152.103.17:8089/tsfile/live/1002_1.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 176
+      "elapsedMs": 293
+    },
+    {
+      "name": "CCTV-3",
+      "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路5",
+      "ok": true,
+      "type": "hls-media",
+      "elapsedMs": 522
     },
     {
       "name": "CCTV-4",
       "url": "http://120.40.39.246:352/newlive/live/hls/4/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1041
+      "elapsedMs": 1631
     },
     {
       "name": "CCTV-4",
@@ -830,21 +837,21 @@
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv4$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10487
+      "elapsedMs": 10605
     },
     {
       "name": "CCTV-4",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv4o$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10488
+      "elapsedMs": 10496
     },
     {
       "name": "CCTV-4",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv4a$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10487
+      "elapsedMs": 10497
     },
     {
       "name": "CCTV-4",
@@ -858,1582 +865,1589 @@
       "url": "http://107.150.60.122/live/cctv5hd.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 375
+      "elapsedMs": 1038
     },
     {
       "name": "CCTV-5",
       "url": "http://101.35.240.114:88/live.php?id=CCTV5$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 364
+      "elapsedMs": 468
     },
     {
       "name": "CCTV-5",
       "url": "http://43.251.226.89:8080/play/5.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10167
+      "elapsedMs": 10277
     },
     {
       "name": "CCTV-5",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv5$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10123
+      "elapsedMs": 10459
     },
     {
       "name": "CCTV-5",
       "url": "http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 252
+      "elapsedMs": 253
     },
     {
       "name": "CCTV-5",
       "url": "http://175.8.28.207:9999/tsfile/live/0005_1.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10234
+      "elapsedMs": 10246
     },
     {
       "name": "CCTV-5+",
       "url": "http://107.150.60.122/live//cctv5p.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 179
+      "elapsedMs": 1213
     },
     {
       "name": "CCTV-5+",
       "url": "http://148.135.93.213/live.php?id=CCTV5p$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10306
+      "elapsedMs": 10285
     },
     {
       "name": "CCTV-5+",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5p$IPV4•线路2",
+      "url": "https://iptv.raind.fun/relay/ysp-cctv5p.m3u8$IPV4•线路2",
+      "ok": false,
+      "reason": "fetch failed",
+      "elapsedMs": 686
+    },
+    {
+      "name": "CCTV-5+",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5p$IPV4•线路3",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 241
+      "elapsedMs": 85
     },
     {
       "name": "CCTV-5+",
-      "url": "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5p$IPV4•线路3",
+      "url": "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv5p$IPV4•线路4",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 1690
-    },
-    {
-      "name": "CCTV-5+",
-      "url": "http://107.150.60.122/live//cctv5p.m3u8$IPV4•线路4",
-      "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 116
+      "elapsedMs": 1285
     },
     {
       "name": "CCTV-5+",
       "url": "http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226711/1.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 2183
+      "elapsedMs": 520
     },
     {
       "name": "CCTV-6",
       "url": "https://piccpndks.v.kcdnvip.com/audio/cctv6_2/index.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1763
+      "elapsedMs": 2019
     },
     {
       "name": "CCTV-6",
       "url": "http://101.35.240.114:88/live.php?id=CCTV6$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 1002
+      "elapsedMs": 471
     },
     {
       "name": "CCTV-6",
       "url": "http://43.251.226.89:8080/play/7.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10484
+      "elapsedMs": 10468
     },
     {
       "name": "CCTV-6",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv6$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10485
+      "elapsedMs": 10457
     },
     {
       "name": "CCTV-6",
       "url": "http://112.27.235.94:8000/hls/7/index.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "HTTP 500",
-      "elapsedMs": 289
+      "elapsedMs": 370
     },
     {
       "name": "CCTV-6",
       "url": "http://xxwx.yoesun.com/xxw/1905电影网.php?id=cctv6$IPV4•线路5",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10365
+      "elapsedMs": 10496
     },
     {
       "name": "CCTV-7",
       "url": "http://183.250.156.180:9999/newlive/live/hls/7/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 725
+      "elapsedMs": 828
     },
     {
       "name": "CCTV-7",
       "url": "http://148.135.93.213/live.php?id=CCTV7$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10485
+      "elapsedMs": 10497
     },
     {
       "name": "CCTV-7",
       "url": "http://43.251.226.89:8080/play/8.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10218
+      "elapsedMs": 10299
     },
     {
       "name": "CCTV-7",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv7$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10534
+      "elapsedMs": 10496
     },
     {
       "name": "CCTV-7",
       "url": "http://iptv.huuc.edu.cn/hls/cctv7hd.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 252
+      "elapsedMs": 253
     },
     {
       "name": "CCTV-7",
       "url": "http://175.8.28.207:9999/tsfile/live/0007_1.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10046
+      "elapsedMs": 10244
     },
     {
       "name": "CCTV-8",
       "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路2",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 790
+      "elapsedMs": 1944
     },
     {
       "name": "CCTV-8",
       "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 389
+      "elapsedMs": 1263
     },
     {
       "name": "CCTV-8",
       "url": "http://101.35.240.114:88/live.php?id=CCTV8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 196
+      "elapsedMs": 487
     },
     {
       "name": "CCTV-8",
       "url": "http://183.215.134.239:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10109
+      "elapsedMs": 10288
     },
     {
       "name": "CCTV-8",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10485
+      "elapsedMs": 10510
     },
     {
       "name": "CCTV-8",
       "url": "http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 252
+      "elapsedMs": 253
     },
     {
       "name": "CCTV-9",
       "url": "https://v4-51aa161c5d4755d1da25ba8c966e4be7.livehwc4.com/play.kankanlive.com/live/1698423397390920.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=735f6192398a295cabc4847734100313",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2555
+      "elapsedMs": 1832
     },
     {
       "name": "CCTV-9",
       "url": "http://148.135.93.213/live.php?id=CCTV9$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10484
+      "elapsedMs": 10406
     },
     {
       "name": "CCTV-9",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv9$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10484
+      "elapsedMs": 10493
     },
     {
       "name": "CCTV-9",
       "url": "http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 252
+      "elapsedMs": 253
     },
     {
       "name": "CCTV-9",
       "url": "http://175.8.28.207:9999/tsfile/live/0009_1.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10232
+      "elapsedMs": 10493
     },
     {
       "name": "CCTV-9",
       "url": "http://t.061899.xyz/tl/tl.php?id=cctv9$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 1437
+      "elapsedMs": 264
     },
     {
       "name": "CCTV-10",
       "url": "http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 806
+      "elapsedMs": 1001
     },
     {
       "name": "CCTV-10",
       "url": "http://101.35.240.114:88/live.php?id=CCTV10$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 364
+      "elapsedMs": 446
     },
     {
       "name": "CCTV-10",
       "url": "http://43.251.226.89:8080/play/11.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10312
+      "elapsedMs": 10030
     },
     {
       "name": "CCTV-10",
       "url": "http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 252
+      "elapsedMs": 253
     },
     {
       "name": "CCTV-10",
       "url": "http://175.8.28.207:9999/tsfile/live/0010_1.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10045
+      "elapsedMs": 10238
     },
     {
       "name": "CCTV-10",
       "url": "http://t.061899.xyz/tl/tl.php?id=cctv10$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 282
+      "elapsedMs": 411
     },
     {
       "name": "CCTV-11",
       "url": "http://183.250.156.180:9999/newlive/live/hls/11/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 730
+      "elapsedMs": 833
     },
     {
       "name": "CCTV-11",
       "url": "http://148.135.93.213/live.php?id=CCTV11$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10484
+      "elapsedMs": 10247
     },
     {
       "name": "CCTV-11",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv11$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10407
+      "elapsedMs": 10491
     },
     {
       "name": "CCTV-11",
       "url": "http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 252
+      "elapsedMs": 253
     },
     {
       "name": "CCTV-11",
       "url": "http://175.8.28.207:9999/tsfile/live/0011_1.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10234
+      "elapsedMs": 10237
     },
     {
       "name": "CCTV-11",
       "url": "http://t.061899.xyz/tl/tl.php?id=cctv11$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 281
+      "elapsedMs": 252
     },
     {
       "name": "CCTV-12",
       "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 790
+      "elapsedMs": 975
     },
     {
       "name": "CCTV-12",
       "url": "http://101.35.240.114:88/live.php?id=CCTV12$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 983
+      "elapsedMs": 1194
     },
     {
       "name": "CCTV-12",
-      "url": "http://j.s.bkpcp.top/jj/cctv12$IPV4•线路2",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8$IPV4•线路2",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 3227
+    },
+    {
+      "name": "CCTV-12",
+      "url": "http://j.s.bkpcp.top/jj/cctv12$IPV4•线路3",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 1104
+      "elapsedMs": 922
     },
     {
       "name": "CCTV-12",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd$IPV4•线路3",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd$IPV4•线路4",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 248
+      "elapsedMs": 72
     },
     {
       "name": "CCTV-12",
-      "url": "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12$IPV4•线路4",
+      "url": "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv12$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 299
-    },
-    {
-      "name": "CCTV-12",
-      "url": "http://107.150.60.122/live//cctv12hd.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 120
+      "elapsedMs": 426
     },
     {
       "name": "CCTV-13",
       "url": "http://59.39.89.130:60901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2163
+      "elapsedMs": 2155
     },
     {
       "name": "CCTV-13",
       "url": "http://148.135.93.213/live.php?id=CCTV13$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10382
+      "elapsedMs": 10299
     },
     {
       "name": "CCTV-13",
       "url": "https://event.pull.hebtv.com/jishi/cp1.m3u8$IPV4•线路3",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 981
+      "elapsedMs": 1392
     },
     {
       "name": "CCTV-13",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv13$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10488
+      "elapsedMs": 10492
     },
     {
       "name": "CCTV-13",
       "url": "https://t.freetv.fun/live/cctv13-21.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "The operation was aborted due to timeout",
-      "elapsedMs": 17999
+      "elapsedMs": 18000
     },
     {
       "name": "CCTV-13",
       "url": "http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8$IPV4•线路6",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 253
+      "elapsedMs": 252
     },
     {
       "name": "CCTV-14",
       "url": "http://153.0.171.163:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 806
+      "elapsedMs": 983
     },
     {
       "name": "CCTV-14",
       "url": "http://101.35.240.114:88/live.php?id=CCTV14$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 191
+      "elapsedMs": 243
     },
     {
       "name": "CCTV-14",
       "url": "https://event.pull.hebtv.com/jishi/cp2.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 264
+      "elapsedMs": 408
     },
     {
       "name": "CCTV-14",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv14$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10033
+      "elapsedMs": 9996
     },
     {
       "name": "CCTV-14",
       "url": "http://43.251.226.89:8080/play/15.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10488
+      "elapsedMs": 10128
     },
     {
       "name": "CCTV-14",
       "url": "http://112.27.235.94:8000/hls/15/index.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 500",
-      "elapsedMs": 291
+      "elapsedMs": 367
     },
     {
       "name": "CCTV-15",
       "url": "http://183.250.156.180:9999/newlive/live/hls/15/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 764
+      "elapsedMs": 884
     },
     {
       "name": "CCTV-15",
       "url": "http://148.135.93.213/live.php?id=CCTV15$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10034
+      "elapsedMs": 10099
     },
     {
       "name": "CCTV-15",
       "url": "http://43.251.226.89:8080/play/16.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10453
+      "elapsedMs": 10490
     },
     {
       "name": "CCTV-15",
       "url": "http://tvbox6.icu/tv/migu.php?id=cctv15$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10491
+      "elapsedMs": 10490
     },
     {
       "name": "CCTV-15",
       "url": "http://p.ytelc.com/169l/0/cctv.php?id=cctv15$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 547
+      "elapsedMs": 524
     },
     {
       "name": "CCTV-15",
       "url": "http://t.061899.xyz/tl/tl.php?id=cctv15$IPV4•线路6",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 321
+      "elapsedMs": 239
     },
     {
       "name": "CCTV-17",
       "url": "http://183.250.156.180:9999/newlive/live/hls/17/live.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1364
+      "elapsedMs": 851
     },
     {
       "name": "CCTV-17",
       "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 848
+      "elapsedMs": 1209
     },
     {
       "name": "CCTV-17",
       "url": "http://74.48.192.96:82/live.php?id=CCTV17$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10493
+      "elapsedMs": 10112
     },
     {
       "name": "CCTV-17",
-      "url": "http://j.s.bkpcp.top/jj/cctv17$IPV4•线路2",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8$IPV4•线路2",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 2093
+    },
+    {
+      "name": "CCTV-17",
+      "url": "http://j.s.bkpcp.top/jj/cctv17$IPV4•线路3",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 582
+      "elapsedMs": 396
     },
     {
       "name": "CCTV-17",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd$IPV4•线路3",
-      "ok": true,
-      "type": "hls-media",
-      "elapsedMs": 1255
-    },
-    {
-      "name": "CCTV-17",
-      "url": "http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv17$IPV4•线路4",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd$IPV4•线路4",
       "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 281
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 73
     },
     {
       "name": "安徽卫视",
       "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1410
+      "elapsedMs": 3459
     },
     {
       "name": "安徽卫视",
       "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 119
+      "elapsedMs": 35
     },
     {
       "name": "安徽卫视",
       "url": "http://101.35.240.114:88/live.php?id=安徽卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 374
+      "elapsedMs": 449
     },
     {
       "name": "安徽卫视",
-      "url": "http://j.s.bkpcp.top/jj/ahws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 1070
+    },
+    {
+      "name": "安徽卫视",
+      "url": "http://j.s.bkpcp.top/jj/ahws$IPV4•线路4",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 398
+      "elapsedMs": 350
     },
     {
       "name": "安徽卫视",
-      "url": "http://192.151.150.154/live/ahwshd.m3u8$IPV4•线路4",
+      "url": "http://192.151.150.154/live/ahwshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 121
-    },
-    {
-      "name": "安徽卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=ahws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 2731
+      "elapsedMs": 30
     },
     {
       "name": "兵团卫视",
       "url": "http://59.39.89.130:60901/tsfile/live/0125_9.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 5129
+      "elapsedMs": 1199
     },
     {
       "name": "兵团卫视",
       "url": "http://204.12.221.218:8181/3m1080p/btws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 17
     },
     {
       "name": "兵团卫视",
       "url": "http://liveout.btzx.com.cn/62ds9e/yil08g.m3u8$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 1943
+      "elapsedMs": 3126
     },
     {
       "name": "兵团卫视",
-      "url": "http://107.150.60.122/live/btws.m3u8$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 345
+    },
+    {
+      "name": "兵团卫视",
+      "url": "http://107.150.60.122/live/btws.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 115
+      "elapsedMs": 33
     },
     {
       "name": "兵团卫视",
-      "url": "http://192.151.150.154/live/btws.m3u8$IPV4•线路4",
+      "url": "http://192.151.150.154/live/btws.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 58
-    },
-    {
-      "name": "兵团卫视",
-      "url": "http://bztv.tvbus.cc:8081/cdnlive/btws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "fetch failed",
-      "elapsedMs": 860
+      "elapsedMs": 16
     },
     {
       "name": "重庆卫视",
       "url": "http://120.198.95.220:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&down=1",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 811
+      "elapsedMs": 943
     },
     {
       "name": "重庆卫视",
-      "url": "http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612070605/app_2/_definst_/ls_2.stream/chunklist.m3u8",
+      "url": "http://p2.ioioz.com/videojs.php?id=https://sjlivecdn9.cbg.cn/202612080505/app_2/_definst_/ls_2.stream/chunklist.m3u8",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 797
+      "elapsedMs": 1455
     },
     {
       "name": "重庆卫视",
       "url": "http://204.12.221.218:8181/3m1080p/cqws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 49
     },
     {
       "name": "重庆卫视",
       "url": "http://148.135.93.213/live.php?id=重庆卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10212
+      "elapsedMs": 10184
     },
     {
       "name": "重庆卫视",
-      "url": "http://j.s.bkpcp.top/jj/cqws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 1085
+    },
+    {
+      "name": "重庆卫视",
+      "url": "http://j.s.bkpcp.top/jj/cqws$IPV4•线路4",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 421
-    },
-    {
-      "name": "重庆卫视",
-      "url": "http://192.151.150.154/live/cqwshd.m3u8$IPV4•线路4",
-      "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 58
+      "elapsedMs": 766
     },
     {
       "name": "东方卫视",
       "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-      "ok": false,
-      "reason": "fetch failed",
-      "elapsedMs": 10932
+      "ok": true,
+      "type": "hls-media",
+      "elapsedMs": 3139
     },
     {
       "name": "东方卫视",
       "url": "http://204.12.221.218:8181/3m1080p/dfws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 60
+      "elapsedMs": 23
     },
     {
       "name": "东方卫视",
       "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-      "ok": false,
-      "reason": "fetch failed",
-      "elapsedMs": 10512
+      "ok": true,
+      "type": "hls-media",
+      "elapsedMs": 1509
+    },
+    {
+      "name": "东方卫视",
+      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "ok": true,
+      "type": "hls-media",
+      "elapsedMs": 1405
     },
     {
       "name": "东方卫视",
       "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8$IPV4•线路2",
       "ok": false,
-      "reason": "fetch failed",
-      "elapsedMs": 10491
-    },
-    {
-      "name": "东方卫视",
-      "url": "http://j.s.bkpcp.top/jj/dfws$IPV4•线路3",
-      "ok": false,
-      "reason": "Not a real HLS playlist",
-      "elapsedMs": 423
-    },
-    {
-      "name": "东方卫视",
-      "url": "http://192.151.150.154/live/dfwshd.m3u8$IPV4•线路4",
-      "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 57
+      "elapsedMs": 621
+    },
+    {
+      "name": "东方卫视",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 781
     },
     {
       "name": "东南卫视",
       "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1223
+      "elapsedMs": 4486
     },
     {
       "name": "东南卫视",
       "url": "http://204.12.221.218:8181/3m1080p/dnws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 17
     },
     {
       "name": "东南卫视",
       "url": "http://148.135.93.213/live.php?id=东南卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10101
+      "elapsedMs": 10090
     },
     {
       "name": "东南卫视",
-      "url": "http://j.s.bkpcp.top/jj/dnws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 1175
+    },
+    {
+      "name": "东南卫视",
+      "url": "http://j.s.bkpcp.top/jj/dnws$IPV4•线路4",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 399
+      "elapsedMs": 1165
     },
     {
       "name": "东南卫视",
-      "url": "http://192.151.150.154/live/dnwshd.m3u8$IPV4•线路4",
+      "url": "http://192.151.150.154/live/dnwshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 57
-    },
-    {
-      "name": "东南卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=dnws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 569
+      "elapsedMs": 41
     },
     {
       "name": "广东卫视",
       "url": "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 6573
+      "elapsedMs": 5533
     },
     {
       "name": "广东卫视",
       "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 832
+      "elapsedMs": 1182
     },
     {
       "name": "广东卫视",
       "url": "http://204.12.221.218:8181/3m1080p/gdws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 60
+      "elapsedMs": 16
     },
     {
       "name": "广东卫视",
       "url": "http://101.35.240.114:88/live.php?id=广东卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 975
+      "elapsedMs": 489
     },
     {
       "name": "广东卫视",
-      "url": "http://j.s.bkpcp.top/jj/gdws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 1136
+    },
+    {
+      "name": "广东卫视",
+      "url": "http://j.s.bkpcp.top/jj/gdws$IPV4•线路4",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 406
-    },
-    {
-      "name": "广东卫视",
-      "url": "http://192.151.150.154/live/gdwshd.m3u8$IPV4•线路4",
-      "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 58
+      "elapsedMs": 471
     },
     {
       "name": "广西卫视",
       "url": "https://piccpndks.v.kcdnvip.com/audio/guangxi_2/index.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1209
+      "elapsedMs": 1225
     },
     {
       "name": "广西卫视",
       "url": "http://148.135.93.213/live.php?id=广西卫视$IPV4•线路1",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10493
+      "elapsedMs": 10165
     },
     {
       "name": "广西卫视",
-      "url": "http://j.s.bkpcp.top/jj/gxws$IPV4•线路2",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8$IPV4•线路2",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 957
+    },
+    {
+      "name": "广西卫视",
+      "url": "http://j.s.bkpcp.top/jj/gxws$IPV4•线路3",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 400
+      "elapsedMs": 325
     },
     {
       "name": "广西卫视",
-      "url": "http://192.151.150.154/live/gxwshd.m3u8$IPV4•线路3",
+      "url": "http://192.151.150.154/live/gxwshd.m3u8$IPV4•线路4",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 58
+      "elapsedMs": 15
     },
     {
       "name": "广西卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=gxws.m3u8$IPV4•线路4",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 1070
-    },
-    {
-      "name": "广西卫视",
-      "url": "http://198980.xyz:8888/rtp/239.49.8.10:8000$IPV4•线路5",
+      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=gxws.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 611
+      "elapsedMs": 4713
     },
     {
       "name": "贵州卫视",
       "url": "http://t.061899.xyz/tl/tl.php?id=gzws",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 264
+      "elapsedMs": 257
     },
     {
       "name": "贵州卫视",
       "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 171
+      "elapsedMs": 191
     },
     {
       "name": "贵州卫视",
       "url": "http://204.12.221.218:8181/3m1080p/gzws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 123
+      "elapsedMs": 17
     },
     {
       "name": "贵州卫视",
       "url": "http://148.135.93.213/live.php?id=贵州卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10379
+      "elapsedMs": 10264
     },
     {
       "name": "贵州卫视",
-      "url": "http://192.151.150.154/live/gzwshd.m3u8$IPV4•线路4",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 1602
+    },
+    {
+      "name": "贵州卫视",
+      "url": "http://192.151.150.154/live/gzwshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 58
-    },
-    {
-      "name": "贵州卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=gzws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 555
+      "elapsedMs": 16
     },
     {
       "name": "河北卫视",
       "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1494
+      "elapsedMs": 2148
     },
     {
       "name": "河北卫视",
       "url": "http://204.12.221.218:8181/3m1080p/hews.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 61
+      "elapsedMs": 17
     },
     {
       "name": "河北卫视",
       "url": "http://148.135.93.213/live.php?id=河北卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10056
+      "elapsedMs": 10115
     },
     {
       "name": "河北卫视",
       "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8$IPV4•线路3",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1223
+      "elapsedMs": 970
     },
     {
       "name": "河北卫视",
-      "url": "http://j.s.bkpcp.top/jj/hbws$IPV4•线路4",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8$IPV4•线路4",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 498
+    },
+    {
+      "name": "河北卫视",
+      "url": "http://j.s.bkpcp.top/jj/hbws$IPV4•线路5",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 403
-    },
-    {
-      "name": "河北卫视",
-      "url": "http://192.151.150.154/live/hewshd.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 58
+      "elapsedMs": 442
     },
     {
       "name": "河南卫视",
       "url": "http://111.59.139.82:11888/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10433
+      "elapsedMs": 10338
     },
     {
       "name": "河南卫视",
       "url": "http://204.12.221.218:8181/3m1080p/haws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 17
     },
     {
       "name": "河南卫视",
       "url": "http://148.135.93.213/live.php?id=河南卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10029
+      "elapsedMs": 10019
     },
     {
       "name": "河南卫视",
-      "url": "http://j.s.bkpcp.top/jj/hnws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "HTTP 429",
-      "elapsedMs": 284
+      "reason": "Empty response body",
+      "elapsedMs": 3013
     },
     {
       "name": "河南卫视",
-      "url": "http://192.151.150.154/live/hawshd.m3u8$IPV4•线路4",
+      "url": "http://j.s.bkpcp.top/jj/hnws$IPV4•线路4",
+      "ok": false,
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 328
+    },
+    {
+      "name": "河南卫视",
+      "url": "http://192.151.150.154/live/hawshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
-    },
-    {
-      "name": "河南卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=henanws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 1110
+      "elapsedMs": 33
     },
     {
       "name": "黑龙江卫视",
       "url": "http://120.198.95.220:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&down=1",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 791
+      "elapsedMs": 2581
     },
     {
       "name": "黑龙江卫视",
       "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 352
+      "elapsedMs": 334
     },
     {
       "name": "黑龙江卫视",
       "url": "http://204.12.221.218:8181/3m1080p/hljws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 16
     },
     {
       "name": "黑龙江卫视",
       "url": "http://148.135.93.213/live.php?id=黑龙江卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 9997
+      "elapsedMs": 10136
     },
     {
       "name": "黑龙江卫视",
-      "url": "http://j.s.bkpcp.top/jj/hljws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "HTTP 429",
-      "elapsedMs": 282
+      "reason": "Empty response body",
+      "elapsedMs": 284
     },
     {
       "name": "黑龙江卫视",
-      "url": "http://192.151.150.154/live/hljwshd.m3u8$IPV4•线路4",
+      "url": "http://j.s.bkpcp.top/jj/hljws$IPV4•线路4",
       "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 57
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 343
     },
     {
       "name": "吉林卫视",
       "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 835
+      "elapsedMs": 978
     },
     {
       "name": "吉林卫视",
       "url": "http://204.12.221.218:8181/3m1080p/jlws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 17
     },
     {
       "name": "吉林卫视",
       "url": "http://148.135.93.213/live.php?id=吉林卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10147
+      "elapsedMs": 10326
     },
     {
       "name": "吉林卫视",
-      "url": "http://j.s.bkpcp.top/jj/jlws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "HTTP 429",
-      "elapsedMs": 265
+      "reason": "Empty response body",
+      "elapsedMs": 1201
     },
     {
       "name": "吉林卫视",
-      "url": "http://192.151.150.154/live/jlwshd.m3u8$IPV4•线路4",
+      "url": "http://j.s.bkpcp.top/jj/jlws$IPV4•线路4",
+      "ok": false,
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 352
+    },
+    {
+      "name": "吉林卫视",
+      "url": "http://192.151.150.154/live/jlwshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 58
-    },
-    {
-      "name": "吉林卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=jlws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 563
+      "elapsedMs": 34
     },
     {
       "name": "江苏卫视",
       "url": "http://8.138.7.223/tv/jsws4k.php",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2250
+      "elapsedMs": 2859
     },
     {
       "name": "江苏卫视",
       "url": "http://204.12.221.218:8181/3m1080p/jsws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 60
+      "elapsedMs": 16
     },
     {
       "name": "江苏卫视",
       "url": "http://101.35.240.114:88/live.php?id=江苏卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 362
+      "elapsedMs": 475
     },
     {
       "name": "江苏卫视",
-      "url": "http://j.s.bkpcp.top/jj/jsws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "HTTP 429",
-      "elapsedMs": 258
+      "reason": "Empty response body",
+      "elapsedMs": 1380
     },
     {
       "name": "江苏卫视",
-      "url": "http://192.151.150.154/live/jswshd.m3u8$IPV4•线路4",
+      "url": "http://j.s.bkpcp.top/jj/jsws$IPV4•线路4",
+      "ok": false,
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 607
+    },
+    {
+      "name": "江苏卫视",
+      "url": "http://192.151.150.154/live/jswshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 57
-    },
-    {
-      "name": "江苏卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=jsws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 1045
+      "elapsedMs": 15
     },
     {
       "name": "江西卫视",
       "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 647
+      "elapsedMs": 782
+    },
+    {
+      "name": "江西卫视",
+      "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+      "ok": false,
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 179
     },
     {
       "name": "江西卫视",
       "url": "http://204.12.221.218:8181/3m1080p/jxws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 60
+      "elapsedMs": 17
     },
     {
       "name": "江西卫视",
       "url": "http://101.35.240.114:88/live.php?id=江西卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 178
+      "elapsedMs": 234
     },
     {
       "name": "江西卫视",
-      "url": "http://j.s.bkpcp.top/jj/jxws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "HTTP 429",
-      "elapsedMs": 261
+      "reason": "Empty response body",
+      "elapsedMs": 307
     },
     {
       "name": "江西卫视",
-      "url": "http://192.151.150.154/live/jxwshd.m3u8$IPV4•线路4",
+      "url": "http://j.s.bkpcp.top/jj/jxws$IPV4•线路4",
       "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 57
-    },
-    {
-      "name": "江西卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=jxws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 554
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 341
     },
     {
       "name": "辽宁卫视",
       "url": "http://120.198.95.220:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&down=1",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 813
+      "elapsedMs": 959
     },
     {
       "name": "辽宁卫视",
       "url": "http://204.12.221.218:8181/3m1080p/lnws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 16
     },
     {
       "name": "辽宁卫视",
       "url": "http://148.135.93.213/live.php?id=辽宁卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10328
+      "elapsedMs": 10255
     },
     {
       "name": "辽宁卫视",
-      "url": "http://j.s.bkpcp.top/jj/lnws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 489
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "http://j.s.bkpcp.top/jj/lnws$IPV4•线路4",
       "ok": false,
       "reason": "HTTP 429",
-      "elapsedMs": 243
+      "elapsedMs": 232
     },
     {
       "name": "辽宁卫视",
-      "url": "http://192.151.150.154/live/lnwshd.m3u8$IPV4•线路4",
+      "url": "http://192.151.150.154/live/lnwshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 58
-    },
-    {
-      "name": "辽宁卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=lnws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 656
+      "elapsedMs": 14
     },
     {
       "name": "内蒙古卫视",
       "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2493
+      "elapsedMs": 2684
     },
     {
       "name": "内蒙古卫视",
       "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1166
+      "elapsedMs": 956
     },
     {
       "name": "内蒙古卫视",
       "url": "http://204.12.221.218:8181/3m1080p/nmgws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 60
+      "elapsedMs": 17
     },
     {
       "name": "内蒙古卫视",
       "url": "http://101.35.240.114:88/live.php?id=内蒙古卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 178
+      "elapsedMs": 233
     },
     {
       "name": "内蒙古卫视",
       "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8$IPV4•线路3",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 991
+      "elapsedMs": 981
     },
     {
       "name": "内蒙古卫视",
-      "url": "http://j.s.bkpcp.top/jj/nmgws$IPV4•线路4",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8$IPV4•线路4",
       "ok": false,
-      "reason": "HTTP 429",
-      "elapsedMs": 275
+      "reason": "Empty response body",
+      "elapsedMs": 564
     },
     {
       "name": "山东卫视",
       "url": "http://125.43.249.76:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10486
+      "elapsedMs": 10485
     },
     {
       "name": "山东卫视",
       "url": "http://204.12.221.218:8181/3m1080p/sdws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 16
     },
     {
       "name": "山东卫视",
       "url": "http://148.135.93.213/live.php?id=山东卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10152
+      "elapsedMs": 10468
     },
     {
       "name": "山东卫视",
-      "url": "http://j.s.bkpcp.top/jj/snws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "Not a real HLS playlist",
-      "elapsedMs": 582
+      "reason": "Empty response body",
+      "elapsedMs": 1279
     },
     {
       "name": "山东卫视",
-      "url": "http://192.151.150.154/live/sdwshd.m3u8$IPV4•线路4",
+      "url": "http://j.s.bkpcp.top/jj/snws$IPV4•线路4",
+      "ok": false,
+      "reason": "HTTP 429",
+      "elapsedMs": 772
+    },
+    {
+      "name": "山东卫视",
+      "url": "http://192.151.150.154/live/sdwshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 58
-    },
-    {
-      "name": "山东卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=sdws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 735
+      "elapsedMs": 15
     },
     {
       "name": "山西卫视",
       "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 995
+      "elapsedMs": 908
     },
     {
       "name": "山西卫视",
       "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 500
+      "elapsedMs": 512
     },
     {
       "name": "陕西卫视",
       "url": "http://101.66.194.176:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10462
+      "elapsedMs": 10444
     },
     {
       "name": "陕西卫视",
       "url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 167
+      "elapsedMs": 168
+    },
+    {
+      "name": "陕西卫视",
+      "url": "http://stream.snrtv.com/sxbc-star-gpFIU9.m3u8",
+      "ok": true,
+      "type": "hls-media",
+      "elapsedMs": 7106
     },
     {
       "name": "四川卫视",
       "url": "http://120.198.95.220:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&down=1",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 402
+      "elapsedMs": 472
     },
     {
       "name": "四川卫视",
-      "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+      "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 176
+      "elapsedMs": 184
+    },
+    {
+      "name": "四川卫视",
+      "url": "https://piccpndks.v.kcdnvip.com/audio/sichuan_2/index.m3u8",
+      "ok": true,
+      "type": "hls-media",
+      "elapsedMs": 1206
     },
     {
       "name": "四川卫视",
       "url": "http://204.12.221.218:8181/3m1080p/scws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 61
+      "elapsedMs": 17
     },
     {
       "name": "四川卫视",
       "url": "http://148.135.93.213/live.php?id=四川卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10261
+      "elapsedMs": 10469
     },
     {
       "name": "四川卫视",
-      "url": "http://j.s.bkpcp.top/jj/scws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "Not a real HLS playlist",
-      "elapsedMs": 410
-    },
-    {
-      "name": "四川卫视",
-      "url": "http://192.151.150.154/live/scwshd.m3u8$IPV4•线路4",
-      "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 58
+      "reason": "Empty response body",
+      "elapsedMs": 519
     },
     {
       "name": "天津卫视",
       "url": "http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 400
+      "elapsedMs": 484
     },
     {
       "name": "天津卫视",
       "url": "http://204.12.221.218:8181/3m1080p/tjws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 62
+      "elapsedMs": 17
     },
     {
       "name": "天津卫视",
       "url": "http://148.135.93.213/live.php?id=天津卫视$IPV4•线路2",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10428
+      "elapsedMs": 10106
     },
     {
       "name": "天津卫视",
-      "url": "http://j.s.bkpcp.top/jj/tjws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8$IPV4•线路3",
       "ok": false,
-      "reason": "Not a real HLS playlist",
-      "elapsedMs": 427
+      "reason": "Empty response body",
+      "elapsedMs": 313
     },
     {
       "name": "天津卫视",
-      "url": "http://192.151.150.154/live/tjwshd.m3u8$IPV4•线路4",
+      "url": "http://j.s.bkpcp.top/jj/tjws$IPV4•线路4",
+      "ok": false,
+      "reason": "HTTP 429",
+      "elapsedMs": 253
+    },
+    {
+      "name": "天津卫视",
+      "url": "http://192.151.150.154/live/tjwshd.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 57
-    },
-    {
-      "name": "天津卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=tjws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 562
+      "elapsedMs": 15
     },
     {
       "name": "西藏卫视",
       "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1615
+      "elapsedMs": 797
+    },
+    {
+      "name": "西藏卫视",
+      "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+      "ok": false,
+      "reason": "Not a real HLS playlist",
+      "elapsedMs": 144
     },
     {
       "name": "西藏卫视",
       "url": "http://204.12.221.218:8181/3m1080p/xzws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 15
     },
     {
       "name": "西藏卫视",
       "url": "http://101.35.240.114:88/live.php?id=西藏卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 178
+      "elapsedMs": 488
     },
     {
       "name": "西藏卫视",
-      "url": "http://192.151.150.154/live/xzws.m3u8$IPV4•线路4",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 521
+    },
+    {
+      "name": "西藏卫视",
+      "url": "http://192.151.150.154/live/xzws.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 58
-    },
-    {
-      "name": "西藏卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=xizangws.m3u8$IPV4•线路5",
-      "ok": false,
-      "reason": "HTTP 403",
-      "elapsedMs": 566
-    },
-    {
-      "name": "西藏卫视",
-      "url": "http://198980.xyz:8888/rtp/239.49.1.56:8000$IPV4•线路6",
-      "ok": false,
-      "reason": "fetch failed",
-      "elapsedMs": 696
+      "elapsedMs": 15
     },
     {
       "name": "新疆卫视",
       "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2100
-    },
-    {
-      "name": "新疆卫视",
-      "url": "https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "ok": false,
-      "reason": "Not a real HLS playlist",
-      "elapsedMs": 233
+      "elapsedMs": 1209
     },
     {
       "name": "新疆卫视",
       "url": "http://204.12.221.218:8181/3m1080p/xjws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 15
     },
     {
       "name": "新疆卫视",
       "url": "http://101.35.240.114:88/live.php?id=新疆卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 179
+      "elapsedMs": 243
     },
     {
       "name": "新疆卫视",
-      "url": "http://192.151.150.154/live/xjws.m3u8$IPV4•线路4",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 533
+    },
+    {
+      "name": "新疆卫视",
+      "url": "http://192.151.150.154/live/xjws.m3u8$IPV4•线路5",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 57
+      "elapsedMs": 15
     },
     {
       "name": "新疆卫视",
-      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=xjws.m3u8$IPV4•线路5",
+      "url": "http://52.cn.mt:999/iptv-app/ysp.php?ch=xjws.m3u8$IPV4•线路6",
       "ok": false,
       "reason": "HTTP 403",
-      "elapsedMs": 583
+      "elapsedMs": 1125
     },
     {
       "name": "延边卫视",
       "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 4498
+      "elapsedMs": 6715
     },
     {
       "name": "延边卫视",
       "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 7542
+      "elapsedMs": 4257
     },
     {
       "name": "延边卫视",
       "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1737
+      "elapsedMs": 2549
     },
     {
       "name": "延边卫视",
       "url": "http://204.12.221.218:8181/3m1080p/ybws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 128
+      "elapsedMs": 17
     },
     {
       "name": "延边卫视",
       "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8$IPV4•线路2",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1691
+      "elapsedMs": 2214
     },
     {
       "name": "延边卫视",
       "url": "http://mg.hmysapp.cn:177/偷源狗/卫视/延边卫视.php?id=301$IPV4•线路3",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 1914
+      "elapsedMs": 3117
     },
     {
       "name": "云南卫视",
       "url": "http://101.66.198.18:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0",
       "ok": false,
       "reason": "fetch failed",
-      "elapsedMs": 10489
+      "elapsedMs": 10486
     },
     {
       "name": "云南卫视",
       "url": "http://p2.ioioz.com/xgplayer.php?id=https://hwapi.yntv.net/ew265l/z1z6s5.m3u8",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 1583
+      "elapsedMs": 1078
     },
     {
       "name": "云南卫视",
       "url": "http://204.12.221.218:8181/3m1080p/ynws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 60
+      "elapsedMs": 18
     },
     {
       "name": "云南卫视",
       "url": "http://nn.7x9d.cn/xzc2.php?ua=TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgNi4xOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTA2LjAuMC4wIFNhZmFyaS81MzcuMzY=&hls=aHR0cDovL3d3dy5kc2suY2MvcGhwL3N4Z2QucGhwP2lkPXlud3M=$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 2237
+      "elapsedMs": 13100
     },
     {
       "name": "云南卫视",
-      "url": "http://j.s.bkpcp.top/jj/ynws$IPV4•线路3",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8$IPV4•线路3",
+      "ok": false,
+      "reason": "Empty response body",
+      "elapsedMs": 1719
+    },
+    {
+      "name": "云南卫视",
+      "url": "http://j.s.bkpcp.top/jj/ynws$IPV4•线路4",
       "ok": false,
       "reason": "Not a real HLS playlist",
-      "elapsedMs": 1774
-    },
-    {
-      "name": "云南卫视",
-      "url": "http://192.151.150.154/live/ynwshd.m3u8$IPV4•线路4",
-      "ok": false,
-      "reason": "HTTP 404",
-      "elapsedMs": 120
+      "elapsedMs": 1326
     },
     {
       "name": "浙江卫视",
       "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 2171
+      "elapsedMs": 1275
     },
     {
       "name": "浙江卫视",
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1949
+      "elapsedMs": 1996
     },
     {
       "name": "浙江卫视",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1670
+      "elapsedMs": 1138
     },
     {
       "name": "浙江卫视",
       "url": "http://204.12.221.218:8181/3m1080p/zjws.m3u8$IPV4•线路1",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 59
+      "elapsedMs": 15
     },
     {
       "name": "浙江卫视",
       "url": "http://101.35.240.114:88/live.php?id=浙江卫视$IPV4•线路2",
       "ok": false,
       "reason": "HTTP 404",
-      "elapsedMs": 425
+      "elapsedMs": 467
     },
     {
       "name": "浙江卫视",
       "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8$IPV4•线路3",
       "ok": true,
       "type": "hls-media",
-      "elapsedMs": 1166
+      "elapsedMs": 1242
     }
   ]
 }
