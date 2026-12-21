@@ -54,9 +54,9 @@
     "title": "CCTV-5+",
     "uris": [
       "http://107.150.60.122/live//cctv5p.m3u8",
+      "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路6",
       "http://120.76.248.139/live/bfgd/4200000246.m3u8",
       "http://47.100.80.251:50001/641886773",
-      "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路6",
       "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
       "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5p$IPV4•线路4"
     ]
@@ -207,8 +207,8 @@
     "title": "东方卫视",
     "uris": [
       "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-      "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+      "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
       "http://120.198.95.220:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&down=1",
       "http://t.061899.xyz/tl/tl.php?id=dfws"
     ]
@@ -386,9 +386,9 @@
     "title": "天津卫视",
     "uris": [
       "http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1",
+      "https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8",
       "http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
       "http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8",
       "http://mg.hmysapp.cn:177/偷源狗/卫视/天津卫视.php?id=301$IPV4•线路6"
     ]
   },
@@ -418,10 +418,10 @@
     "title": "延边卫视",
     "uris": [
       "https://srs.iyb983.cn/video/CYS/index.m3u8",
-      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
-      "http://120.76.248.139/live/bfgd/4200000117.m3u8$IPV4•线路2",
-      "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
       "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+      "http://120.76.248.139/live/bfgd/4200000117.m3u8",
+      "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+      "http://120.76.248.139/live/bfgd/4200000117.m3u8$IPV4•线路2",
       "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8$IPV4•线路4"
     ]
   },
@@ -442,11 +442,11 @@
     "title": "浙江卫视",
     "uris": [
       "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8$IPV4•线路3",
       "http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8",
       "http://120.198.95.220:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&down=1",
-      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8"
     ]
   },
   {
